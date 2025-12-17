@@ -1,8 +1,8 @@
 import { formatMoney } from "../../utils/money";
 
-export function PaymentSummary(paymentSummary){
+export function PaymentSummary({paymentSummary}){
   return(
-    <div className="payment-summary">
+    <div  className="payment-summary">
             <div className="payment-summary-title">
               Payment Summary
             </div>
@@ -19,7 +19,7 @@ export function PaymentSummary(paymentSummary){
                 <div className="payment-summary-row">
                   <div>Shipping &amp; handling:</div>
                   <div className="payment-summary-money">
-                    {formatMoney(paymentSummary.shippingCosCentst)}
+                    {formatMoney(paymentSummary.shippingCostCents)}
                   </div>
                 </div>
 
@@ -45,7 +45,7 @@ export function PaymentSummary(paymentSummary){
               </>
 
             )}
-
           </div>
+       
   );
 }
